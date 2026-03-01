@@ -1,0 +1,8 @@
+define o = Character("Odus", color="c8ffc8")
+define x = Character("Michael", color="c8ffc8")
+define k = Character("Marina", color="c8ffc8")
+define z = Character("The Doctor", color="c8ffc8")
+define p = Character("Mrs. ???", color="c8ffc8")
+define j = Character("Josephine", color="c8ffc8")
+define m = Character("Mr.Pickles", color="c8ffc8")
+define c = Character("Ms. Clover", color="c8ffc8")
